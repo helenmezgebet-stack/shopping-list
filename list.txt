@@ -1,0 +1,9 @@
+maize
+rice
+sugar
+salt
+teff
+oil
+baking powder
+baking flour
+
