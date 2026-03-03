@@ -1,9 +1,7 @@
-maize
-rice
-sugar
-salt
-teff
-oil
-baking powder
-baking flour
-
+chocalate
+cake
+ice cream
+crisps
+pop corn
+sweets
+biscuits
